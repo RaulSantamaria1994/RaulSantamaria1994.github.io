@@ -7,10 +7,10 @@
 <meta name="robots" content="noindex">
 <!-- Fuente de Raul_Santamaria_CV.pdf. Para regenerar el PDF: ver README. -->
 <style>
-  @page{size:A4; margin:11mm 14mm;}
+  @page{size:A4; margin:10mm 13mm;}
   :root{--text:#2e2822; --soft:#4f463c; --muted:#6e6253; --accent:#984a26; --line:#e2d8c8;}
   *{box-sizing:border-box;}
-  body{margin:0; font-family:Arial, "Liberation Sans", Helvetica, sans-serif; font-size:9.4pt; line-height:1.38; color:var(--text); background:#fff;}
+  body{margin:0; font-family:Arial, "Liberation Sans", Helvetica, sans-serif; font-size:9.1pt; line-height:1.32; color:var(--text); background:#fff;}
   .page{max-width:180mm; margin:0 auto;}
   header{display:flex; align-items:center; gap:16px;}
   .header-text{flex:1; min-width:0;}
@@ -20,9 +20,9 @@
   .contact{margin-top:6px; color:var(--soft); font-size:8.8pt;}
   .contact a{color:var(--soft); text-decoration:none;}
   .contact span + span::before{content:" · "; color:var(--muted);}
-  h2{font-size:9pt; text-transform:uppercase; letter-spacing:.12em; color:var(--accent); margin:11px 0 5px; padding-bottom:2px; border-bottom:1px solid var(--line);}
+  h2{font-size:9pt; text-transform:uppercase; letter-spacing:.12em; color:var(--accent); margin:9px 0 4px; padding-bottom:2px; border-bottom:1px solid var(--line);}
   p{margin:0;}
-  .item{margin-bottom:7px; break-inside:avoid;}
+  .item{margin-bottom:5px; break-inside:avoid;}
   .item:last-child{margin-bottom:0;}
   .row{display:flex; justify-content:space-between; gap:12px; align-items:baseline;}
   .item-title{font-weight:700; font-size:10pt;}
@@ -59,7 +59,7 @@
   </header>
 
   <h2>Perfil</h2>
-  <p>AI Engineer junior que ya ha llevado a producción una app construida con agentes de IA (Claude Code) y desarrollo dirigido por especificaciones. Base sólida de backend (Python/FastAPI, TypeScript/Fastify, PostgreSQL, tests y CI) y especialización en LLMs, RAG, agentes y evaluación en el bootcamp de AI Engineering de Neoland. Siete años en el sector sanitario me aportan rigor para evaluar resultados y conocimiento del dominio salud.</p>
+  <p>AI Engineer junior. He publicado Archifact, una Agent Skill evaluada de arquitectura de software, y llevado a producción una app construida con agentes de IA y desarrollo dirigido por especificaciones. Base de backend (Python/FastAPI, TypeScript/Fastify, PostgreSQL, tests y CI) y especialización en LLMs, RAG, agentes y evaluación en Neoland. Siete años en el sector sanitario me aportan rigor para evaluar resultados y conocimiento del dominio salud.</p>
 
   <h2>Formación en IA</h2>
   <div class="item">
@@ -77,11 +77,18 @@
     <dt>Backend</dt><dd>Python, FastAPI, Pydantic, TypeScript, Fastify, zod, WebSockets, REST</dd>
     <dt>Datos</dt><dd>PostgreSQL, SQLAlchemy, Drizzle, Alembic, SQL, MongoDB</dd>
     <dt>Calidad y DevOps</dt><dd>pytest, Vitest, GitHub Actions, Docker, Railway, Git</dd>
-    <dt>Desarrollo con IA</dt><dd>Claude Code, desarrollo dirigido por especificaciones, revisión de código generado</dd>
+    <dt>Desarrollo con IA</dt><dd>Claude Code, Agent Skills, desarrollo dirigido por especificaciones, revisión de código generado</dd>
     <dt>Otros</dt><dd>React Native, Expo, Java, Kotlin</dd>
   </dl>
 
   <h2>Proyectos</h2>
+  <div class="item">
+    <div class="row"><span class="item-title">Archifact — Agent Skill de arquitectura de software, v1.0.0</span><span class="date">github.com/RaulSantamaria1994/Archifact</span></div>
+    <ul>
+      <li>Skill instalable en Cursor, Claude Code, Copilot y Gemini CLI: recomienda arquitectura por capa y la adapta al stack.</li>
+      <li><strong>25 casos de evaluación</strong> (93,5 % de acierto, +34 puntos frente a no usarla); validador y CI.</li>
+    </ul>
+  </div>
   <div class="item">
     <div class="row"><span class="item-title">Smartnomic — finanzas del hogar, en producción (Android y web)</span><span class="date">github.com/RaulSantamaria1994/Smartnomic</span></div>
     <ul>

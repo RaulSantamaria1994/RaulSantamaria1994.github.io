@@ -8,8 +8,10 @@ Editar:
 - `raul.jpg` — foto original (se usa al compartir el enlace); `raul-480.*` y `raul-300.webp` son las versiones optimizadas que muestra la web
 
 Para añadir un proyecto, copia uno de los bloques `<article class="project ...">`
-de la sección `#proyectos`, cambia textos, etiquetas y enlaces, y actualiza el número (`P—03`).
+de la sección `#proyectos`, cambia textos, etiquetas y enlaces.
 Los colores están en las variables de `:root` (tema claro y oscuro).
+
+Proyectos actuales: Archifact (Agent Skill v1.0.0), Smartnomic, RPG, app IoT de Vaelsys.
 
 ## Chat de la portada
 Las respuestas del chat están en el objeto `ANSWERS` del `<script>` final de `index.html`
