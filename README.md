@@ -20,7 +20,11 @@ Las respuestas del chat están en el objeto `ANSWERS` del `<script>` final de `i
 Para añadir un tema: crea una entrada en `ANSWERS`, otra en `INTENTS` y, si quieres, un botón
 con `data-ask="clave"`. No hay LLM detrás: es un chat guionizado que funciona en GitHub Pages.
 
-## CV en PDF
-`cv/cv.html` es la fuente del CV y `cv/Raul_Santamaria_CV.pdf` el archivo que se descarga desde la web.
-Si cambias el CV, abre `cv/cv.html` en Chrome, pulsa Imprimir → "Guardar como PDF"
-(tamaño A4, márgenes "Predeterminados") y sustituye `cv/Raul_Santamaria_CV.pdf`.
+## CV (PDF y Word)
+`cv/cv.html` es la fuente del CV. Está pensado para que lo lean los ATS (programas de selección):
+una sola columna, sin tablas, columnas ni imágenes, encabezados estándar, fechas MM/AAAA y URLs escritas completas.
+`cv/Raul_Santamaria_CV.pdf` es el archivo que se descarga desde la web y `cv/Raul_Santamaria_CV.docx` la versión Word.
+
+Si cambias el CV:
+- PDF: abre `cv/cv.html` en Chrome, pulsa Imprimir → "Guardar como PDF" (tamaño A4, márgenes "Predeterminados") y sustituye `cv/Raul_Santamaria_CV.pdf`.
+- Word: `pandoc cv/cv.html -o cv/Raul_Santamaria_CV.docx` y borra las líneas de título y autor que añade pandoc al principio.
