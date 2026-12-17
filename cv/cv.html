@@ -59,7 +59,7 @@
   </header>
 
   <h2>Perfil</h2>
-  <p>AI Engineer junior. He publicado Archifact, una Agent Skill evaluada de arquitectura de software, y llevado a producción una app construida con agentes de IA y desarrollo dirigido por especificaciones. Base de backend (Python/FastAPI, TypeScript/Fastify, PostgreSQL, tests y CI) y especialización en LLMs, RAG, agentes y evaluación en Neoland. Siete años en el sector sanitario me aportan rigor para evaluar resultados y conocimiento del dominio salud.</p>
+  <p>AI Engineer junior. He construido EasyOptics, un RAG evaluado sobre guías clínicas de optometría, publicado Archifact, una Agent Skill evaluada, y llevado a producción una app construida con agentes de IA. Base de backend (Python/FastAPI, TypeScript/Fastify, PostgreSQL, tests y CI) y bootcamp de AI Engineering en Neoland. Siete años en el sector sanitario me aportan rigor para evaluar resultados y conocimiento del dominio salud.</p>
 
   <h2>Formación en IA</h2>
   <div class="item">
@@ -73,7 +73,7 @@
 
   <h2>Competencias técnicas</h2>
   <dl class="skills">
-    <dt>IA generativa</dt><dd>LLMs, RAG, bases vectoriales, LangChain, LangGraph, agentes, MCP, evals <span class="learn">(en formación)</span></dd>
+    <dt>IA generativa</dt><dd>RAG, pgvector, embeddings, Ollama, evals (LLM-as-judge), guardrails · <span class="learn">LangGraph y MCP en formación</span></dd>
     <dt>Backend</dt><dd>Python, FastAPI, Pydantic, TypeScript, Fastify, zod, WebSockets, REST</dd>
     <dt>Datos</dt><dd>PostgreSQL, SQLAlchemy, Drizzle, Alembic, SQL, MongoDB</dd>
     <dt>Calidad y DevOps</dt><dd>pytest, Vitest, GitHub Actions, Docker, Railway, Git</dd>
@@ -82,6 +82,14 @@
   </dl>
 
   <h2>Proyectos</h2>
+  <div class="item">
+    <div class="row"><span class="item-title">EasyOptics — asistente RAG sobre guías clínicas de optometría</span><span class="date">github.com/RaulSantamaria1994/EasyOptics</span></div>
+    <ul>
+      <li>Construí un RAG sobre <strong>42 guías clínicas</strong> (FastAPI, pgvector, Ollama) que cita documento, sección y página.</li>
+      <li>Medí la calidad con <strong>126 preguntas doradas</strong> que validé como experto: recall@5 0,71 y <strong>faithfulness 0,9957</strong>.</li>
+      <li>Calibré un juez LLM (kappa 0,61) que bloquea regresiones en CI; guardrails, AI Act y DPIA; <strong>403 tests</strong>.</li>
+    </ul>
+  </div>
   <div class="item">
     <div class="row"><span class="item-title">Archifact — Agent Skill de arquitectura de software, v1.0.0</span><span class="date">github.com/RaulSantamaria1994/Archifact</span></div>
     <ul>
@@ -93,16 +101,12 @@
     <div class="row"><span class="item-title">Smartnomic — finanzas del hogar, en producción (Android y web)</span><span class="date">github.com/RaulSantamaria1994/Smartnomic</span></div>
     <ul>
       <li>Llevé a producción en <strong>12 días</strong> una app con <strong>12 funcionalidades</strong> dirigiendo agentes de IA (Claude Code).</li>
-      <li>Diseñé un monorepo <strong>TypeScript</strong> (Fastify, zod, Drizzle) con tiempo real y modo sin conexión sin duplicados.</li>
       <li>Aseguré la calidad con <strong>79 ficheros de tests</strong> y CI; corregí <strong>5 vulnerabilidades</strong> de una auditoría (1 alta).</li>
     </ul>
   </div>
   <div class="item">
-    <div class="row"><span class="item-title">RPG narrativo cooperativo — backend Python en tiempo real</span><span class="date">github.com/RaulSantamaria1994/RPG</span></div>
-    <ul>
-      <li>Desarrollé un backend <strong>FastAPI</strong> que sincroniza partidas por <strong>WebSockets</strong>, como un asistente LLM en streaming.</li>
-      <li>Cubrí la lógica con <strong>22 ficheros de tests</strong> (pytest, concurrencia) y automaticé el APK con GitHub Actions.</li>
-    </ul>
+    <div class="row"><span class="item-title">Más proyectos y colaboraciones</span><span class="date">github.com/RaulSantamaria1994</span></div>
+    <ul><li><strong>job-helper</strong> (memoria con Mem0 y Qdrant, LLM; 137 tests), <strong>WH40K List Creator</strong> (Agent Skill) y, en equipo, <strong>delivery-workflow</strong> (trazas con Langfuse) y <strong>aTempo</strong> (Solidity).</li></ul>
   </div>
 
   <h2>Experiencia</h2>
