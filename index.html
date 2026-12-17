@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Raúl Santamaría — AI Engineer Junior · Python, LLMs, RAG y agentes</title>
-<meta name="description" content="Raúl Santamaría Domínguez, AI Engineer junior en Valladolid. Aplicaciones con LLMs, RAG y agentes sobre backend Python y TypeScript; desarrollo con agentes de IA. Bootcamp de AI Engineering en Neoland y CFGS DAM. Disponible presencial, híbrido o remoto.">
+<meta name="description" content="Raúl Santamaría Domínguez, AI Engineer junior en Valladolid. RAG evaluado sobre guías clínicas (EasyOptics), Agent Skills publicadas y backend Python y TypeScript construido con agentes de IA. Bootcamp de AI Engineering en Neoland. Disponible presencial, híbrido o remoto.">
 <meta name="author" content="Raúl Santamaría Domínguez">
 <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
@@ -27,7 +27,7 @@
   "@type":"Person",
   "name":"Raúl Santamaría Domínguez",
   "jobTitle":"AI Engineer Junior",
-  "knowsAbout":["AI Engineering","Large Language Models","RAG","AI Agents","Agent Skills","LangChain","LangGraph","Prompt Engineering","Python","FastAPI","Pydantic","TypeScript","Fastify","PostgreSQL","Docker","Claude Code","Spec-driven development"],
+  "knowsAbout":["AI Engineering","Large Language Models","RAG","LLM Evaluation","Guardrails","pgvector","Ollama","AI Agents","Agent Skills","LangChain","LangGraph","Prompt Engineering","Python","FastAPI","Pydantic","TypeScript","Fastify","PostgreSQL","Docker","Claude Code","Spec-driven development"],
   "alumniOf":[{"@type":"EducationalOrganization","name":"Neoland"},{"@type":"EducationalOrganization","name":"IES Julián Marías"},{"@type":"CollegeOrUniversity","name":"Universidad de Valladolid"}],
   "address":{"@type":"PostalAddress","addressLocality":"Valladolid","addressCountry":"ES"},
   "email":"mailto:raulsantamariadominguez@gmail.com",
@@ -413,6 +413,17 @@
   .arch > :nth-child(n+6){transition-delay:.75s;}
 
   /* Hoja de ruta */
+  .more-head{margin-top:18px;}
+  .more-head h3{font-size:1.35rem; font-weight:800;}
+  .more-head p{color:var(--muted); margin-top:4px;}
+  .more-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:16px;}
+  .mini{padding:24px; display:flex; flex-direction:column; gap:10px;}
+  .mini-top{display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap;}
+  .mini-top h4{font-size:1.15rem; font-weight:800; margin:0;}
+  .mini-kind{font-size:.72rem; font-weight:700; color:var(--muted); background:var(--panel); padding:2px 9px; border-radius:999px;}
+  .mini-meta{font-size:.82rem; color:var(--muted);}
+  .mini p{color:var(--text-2); font-size:.93rem; margin:0;}
+  .mini-links{display:flex; gap:8px; flex-wrap:wrap; margin-top:auto; padding-top:6px;}
   .roadmap{padding:30px 34px; display:grid; grid-template-columns:1fr 1.6fr; gap:32px; border-style:dashed; border-color:var(--border-2);}
   .roadmap-head h3{font-size:1.4rem; font-weight:800; margin-top:12px;}
   .roadmap-head p{color:var(--text-2); margin-top:10px; font-size:.95rem;}
@@ -547,7 +558,7 @@
     section{padding-top:84px;}
     .facts{grid-template-columns:1fr;}
     .fact.wide{grid-column:auto;}
-    .pillars, .skill-groups, .transfer{grid-template-columns:1fr;}
+    .pillars, .skill-groups, .transfer, .more-grid{grid-template-columns:1fr;}
     .project-main, .project-side, .about-text, .about-side{padding:24px;}
     .roadmap{padding:24px;}
     .contact{padding:30px 24px;}
@@ -607,7 +618,7 @@
     <a class="logo intro" href="#inicio" aria-label="RS · Raúl Santamaría, inicio" style="animation-delay:.05s">RS</a>
     <p class="hello intro" style="animation-delay:.15s">Hola, soy Raúl <span class="wave" aria-hidden="true">👋</span></p>
     <h1 class="intro" style="animation-delay:.25s"><span class="grad">AI Engineer</span></h1>
-    <p class="hero-sub intro" style="animation-delay:.35s">Junior · <b>LLMs, RAG y agentes</b> sobre backend Python y TypeScript. Construyo con agentes de IA. Antes, siete años como óptico‑optometrista.</p>
+    <p class="hero-sub intro" style="animation-delay:.35s">Junior · <b>LLMs, RAG y agentes</b> sobre backend Python y TypeScript. He construido un RAG evaluado sobre guías clínicas. Antes, siete años como óptico‑optometrista.</p>
 
     <div class="avatar-wrap intro" style="animation-delay:.45s">
       <div class="avatar" id="avatar">
@@ -663,8 +674,8 @@
         <div class="fact card glass reveal"><dt>Ubicación</dt><dd>Valladolid · presencial, híbrido o remoto</dd></div>
         <div class="fact card glass reveal"><dt>Idiomas</dt><dd>Español nativo · Inglés avanzado</dd></div>
         <div class="fact card glass reveal"><dt>Formación</dt><dd>Bootcamp AI Engineering · Neoland (en curso) · CFGS DAM (2026)</dd></div>
-        <div class="fact card glass reveal"><dt>Experiencia</dt><dd>Archifact, Agent Skill publicada · Smartnomic, app en producción · prácticas en Vaelsys · 7 años en sector sanitario</dd></div>
-        <div class="fact card glass wide reveal"><dt>Stack</dt><dd class="tags" style="margin-top:10px"><span class="tag strong">Python</span><span class="tag strong">FastAPI</span><span class="tag strong">Pydantic</span><span class="tag strong">PostgreSQL</span><span class="tag strong">pytest</span><span class="tag strong">TypeScript</span><span class="tag strong">Fastify</span><span class="tag strong">Claude Code</span><span class="tag strong">Agent Skills</span><span class="tag">Docker</span><span class="tag">WebSockets</span><span class="tag learning">APIs de LLMs</span><span class="tag learning">RAG</span><span class="tag learning">LangGraph</span><span class="tag learning">MCP</span></dd></div>
+        <div class="fact card glass reveal"><dt>Experiencia</dt><dd>EasyOptics, RAG evaluado · Archifact, Agent Skill publicada · Smartnomic, app en producción · prácticas en Vaelsys · 7 años en sector sanitario</dd></div>
+        <div class="fact card glass wide reveal"><dt>Stack</dt><dd class="tags" style="margin-top:10px"><span class="tag strong">Python</span><span class="tag strong">FastAPI</span><span class="tag strong">Pydantic</span><span class="tag strong">PostgreSQL</span><span class="tag strong">pytest</span><span class="tag strong">TypeScript</span><span class="tag strong">Fastify</span><span class="tag strong">Claude Code</span><span class="tag strong">Agent Skills</span><span class="tag strong">RAG</span><span class="tag strong">pgvector</span><span class="tag strong">Ollama</span><span class="tag strong">Evals de LLM</span><span class="tag">Docker</span><span class="tag">WebSockets</span><span class="tag learning">LangGraph</span><span class="tag learning">MCP</span></dd></div>
       </dl>
       <div class="facts-actions reveal">
         <button class="btn" type="button" data-copy="raulsantamariadominguez@gmail.com">
@@ -683,7 +694,7 @@
       <div class="sec-head reveal">
         <span class="pill-label glass"><svg class="ic" viewBox="0 0 24 24" style="color:var(--blue)"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>Enfoque</span>
         <h2 class="sec-title">Qué aporto <span class="soft">como AI Engineer.</span></h2>
-        <p class="sec-sub">Las competencias que más piden las ofertas de AI Engineering. Indico con claridad qué tengo ya demostrado en proyectos y qué estoy aprendiendo ahora en el bootcamp.</p>
+        <p class="sec-sub">Las competencias que más piden las ofertas de AI Engineering. Indico con claridad qué tengo ya demostrado en proyectos y qué sigo aprendiendo en el bootcamp.</p>
       </div>
       <div class="pillars">
         <article class="pillar card glass lift reveal">
@@ -696,30 +707,37 @@
         <article class="pillar card glass lift reveal">
           <div class="pillar-icon" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6Z"/></svg></div>
           <h3>Calidad y evaluación</h3>
-          <p>Un centenar de ficheros de tests entre pytest y Vitest, CI contra PostgreSQL real y una auditoría de seguridad con sus fallos corregidos. En Archifact, 25 casos de evaluación de una Agent Skill con graders (93,5 % de acierto). Ahora, evaluación de LLMs, guardrails y defensa frente a prompt injection.</p>
-          <div class="tags"><span class="tag">pytest</span><span class="tag">Vitest</span><span class="tag">GitHub Actions</span><span class="tag">Evals de Agent Skills</span><span class="tag learning">LangSmith</span><span class="tag learning">Guardrails</span></div>
-          <div class="status-line"><span class="pip done"></span>Tests y evals de skill demostrados · <span class="pip learn"></span>evals de LLM en formación</div>
+          <p>En EasyOptics, 126 preguntas doradas validadas por mí como experto, faithfulness de 0,9957 medida con un juez LLM calibrado frente a mí (kappa 0,61) y regresiones bloqueadas en CI. En Archifact, 25 evals con graders (93,5 % de acierto). Además, cientos de tests con pytest y Vitest y CI contra PostgreSQL real.</p>
+          <div class="tags"><span class="tag">Golden dataset</span><span class="tag">LLM-as-judge</span><span class="tag">Faithfulness</span><span class="tag">Recall@k</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span><span class="tag learning">LangSmith</span></div>
+          <div class="status-line"><span class="pip done"></span>Demostrado en EasyOptics y Archifact</div>
         </article>
         <article class="pillar card glass lift reveal">
           <div class="pillar-icon" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></div>
           <h3>Integración de LLMs</h3>
-          <p>APIs de OpenAI, Anthropic y Google; prompting profesional (CoT, ReAct, few-shot), salidas estructuradas y control de tokens, coste, latencia y rate limits.</p>
-          <div class="tags"><span class="tag learning">APIs de LLMs</span><span class="tag learning">Prompt engineering</span><span class="tag learning">Structured outputs</span><span class="tag learning">Multimodal</span></div>
-          <div class="status-line"><span class="pip learn"></span>En formación · Neoland</div>
+          <p>En EasyOptics, generación con modelos locales (Ollama, qwen3) detrás de una interfaz intercambiable, prompts versionados, respuestas con citas verificadas y abstención cuando no hay respaldo. En job-helper, un LLM adapta mi CV sin inventar experiencia. En el bootcamp sumo las APIs de OpenAI, Anthropic y Google y las salidas estructuradas.</p>
+          <div class="tags"><span class="tag">Ollama</span><span class="tag">Prompts versionados</span><span class="tag">Citas y abstención</span><span class="tag learning">APIs de OpenAI · Anthropic · Google</span><span class="tag learning">Structured outputs</span></div>
+          <div class="status-line"><span class="pip done"></span>Demostrado en EasyOptics y job-helper · <span class="pip learn"></span>APIs comerciales en formación</div>
         </article>
         <article class="pillar card glass lift reveal">
           <div class="pillar-icon" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/><path d="M5 11.5v6c0 1.4 3.1 2.5 7 2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m20 20 1.5 1.5"/></svg></div>
           <h3>RAG y agentes</h3>
-          <p>He publicado <strong>Archifact</strong>, una Agent Skill instalable que recomienda arquitectura de software. En el bootcamp sumo embeddings y bases vectoriales, búsqueda híbrida y reranking; agentes con memoria y tool calling en LangGraph, sistemas multi-agente y MCP.</p>
-          <div class="tags"><span class="tag">Agent Skills</span><span class="tag learning">RAG</span><span class="tag learning">Embeddings</span><span class="tag learning">Qdrant · ChromaDB</span><span class="tag learning">LangChain · LangGraph</span><span class="tag learning">MCP</span></div>
-          <div class="status-line"><span class="pip done"></span>Agent Skill publicada · <span class="pip learn"></span>RAG y LangGraph en formación</div>
+          <p>EasyOptics es un RAG sobre 42 guías clínicas con pgvector y embeddings multilingües, en el que comparé con métricas la búsqueda vectorial, la léxica, la híbrida (RRF) y un reranker. job-helper usa memoria semántica con Mem0 y Qdrant, y Archifact y WH40K List Creator son Agent Skills publicadas. En el bootcamp sumo LangGraph, tool calling y MCP.</p>
+          <div class="tags"><span class="tag">RAG</span><span class="tag">pgvector</span><span class="tag">Embeddings</span><span class="tag">Reranking · RRF</span><span class="tag">Mem0 · Qdrant</span><span class="tag">Agent Skills</span><span class="tag learning">LangGraph</span><span class="tag learning">MCP</span></div>
+          <div class="status-line"><span class="pip done"></span>RAG, memoria y skills demostrados · <span class="pip learn"></span>LangGraph y MCP en formación</div>
         </article>
-        <article class="pillar card glass lift reveal" style="grid-column:1/-1">
+        <article class="pillar card glass lift reveal">
+          <div class="pillar-icon" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6Z"/><path d="M12 8v4M12 16h.01"/></svg></div>
+          <h3>Guardrails e IA responsable</h3>
+          <p>En EasyOptics, los datos personales se bloquean antes de llamar a ningún modelo, sin guardarlos; también rechazo las peticiones fuera de la finalidad, la inyección de prompt y la fuga del prompt de sistema, con límites de tokens y logs limpios. Lo acompañan los análisis de AI Act, protección de datos (DPIA) y producto sanitario (MDR).</p>
+          <div class="tags"><span class="tag">Guardrails</span><span class="tag">Prompt injection</span><span class="tag">Datos personales</span><span class="tag">AI Act</span><span class="tag">DPIA · RGPD</span></div>
+          <div class="status-line"><span class="pip done"></span>Demostrado en EasyOptics</div>
+        </article>
+        <article class="pillar card glass lift reveal">
           <div class="pillar-icon" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 15.5h5M2 12v3M22 12v3"/></svg></div>
           <h3>Ingeniería con agentes de IA</h3>
-          <p>Smartnomic y Archifact están hechos con <strong>desarrollo dirigido por especificaciones</strong>: una constitución técnica y un <code>AGENTS.md</code> fijan las reglas, cada funcionalidad pasa por especificación, plan y tareas, y agentes de código (Claude Code) implementan bajo mi revisión, con tests, lint, evals y CI como red de seguridad. Doce funcionalidades de Smartnomic en producción en menos de dos semanas; Archifact publicada como Agent Skill v1.0.0.</p>
-          <div class="tags"><span class="tag">Claude Code</span><span class="tag">Spec-driven development</span><span class="tag">AGENTS.md</span><span class="tag">Revisión de código generado</span><span class="tag">Guardrails en CI</span></div>
-          <div class="status-line"><span class="pip done"></span>Demostrado en Smartnomic y Archifact</div>
+          <p>EasyOptics, Smartnomic y Archifact están hechos con <strong>desarrollo dirigido por especificaciones</strong>: una constitución y un <code>AGENTS.md</code> fijan las reglas, cada tarea pasa por especificación, plan y revisión, y los agentes (Claude Code, opencode) implementan bajo mi supervisión, con tests, evals y CI como red de seguridad. EasyOptics usa el ciclo de entrega de delivery-workflow, un paquete de agentes en el que también colaboro.</p>
+          <div class="tags"><span class="tag">Claude Code</span><span class="tag">opencode</span><span class="tag">Spec-driven development</span><span class="tag">AGENTS.md</span><span class="tag">Revisión de código generado</span></div>
+          <div class="status-line"><span class="pip done"></span>Demostrado en EasyOptics, Smartnomic y Archifact</div>
         </article>
       </div>
     </div>
@@ -731,10 +749,72 @@
       <div class="sec-head reveal">
         <span class="pill-label glass"><svg class="ic" viewBox="0 0 24 24" style="color:var(--green)"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>Proyectos</span>
         <h2 class="sec-title">Software construido <span class="soft">de principio a fin.</span></h2>
-        <p class="sec-sub">Una Agent Skill publicada y evaluada, una app en producción y la base de backend que exige un producto de IA. Los proyectos del bootcamp se irán sumando aquí.</p>
+        <p class="sec-sub">Un RAG evaluado sobre guías clínicas, Agent Skills publicadas, una app en producción y la base de backend que exige un producto de IA.</p>
       </div>
 
       <div class="projects">
+        <!-- EasyOptics -->
+        <article class="project card glass reveal">
+          <div class="project-main">
+            <div class="project-top">
+              <div class="project-icon" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+              <div>
+                <h3 class="project-title">EasyOptics</h3>
+                <div class="project-type">Asistente RAG para ópticos-optometristas · guías clínicas · modelos locales</div>
+              </div>
+            </div>
+            <p class="project-desc">Responde preguntas de ópticos-optometristas sobre guías clínicas (TFOS DEWS III, IMI y BCLA CLEAR) y cita el documento, la sección y la página de cada afirmación. Une mis dos mundos: siete años de clínica y AI Engineering.</p>
+            <ul class="project-points">
+              <li><strong>RAG medido, no a ojo</strong>: 126 preguntas doradas escritas y validadas por mí como óptico-optometrista (84 sobre las guías y 42 de abstención, fuera de finalidad y adversariales); recall@5 de 0,71 y faithfulness de 0,9957.</li>
+              <li><strong>Juez LLM calibrado</strong> frente al experto (kappa 0,61; detecta 30 de 31 afirmaciones sin respaldo). Una faithfulness por debajo de 0,95 bloquea la fusión en CI.</li>
+              <li><strong>Recuperación elegida con datos</strong>: comparé la vectorial (pgvector, HNSW, bge-m3) con la léxica, la híbrida con RRF y un reranker, y mantuve la vectorial porque las otras no mejoraban las métricas.</li>
+              <li><strong>Guardrails</strong>: bloqueo de datos personales antes de llamar al modelo, respuestas fijas fuera de la finalidad, defensa frente a inyección de prompt y límites de tokens.</li>
+              <li><strong>Ingeniería y cumplimiento</strong>: ingesta incremental e idempotente de 42 fuentes, 403 tests, 13 ADR, trazas, métricas y pruebas de carga, y análisis de AI Act, protección de datos y producto sanitario. Construido con agentes de IA bajo mi supervisión.</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-dark" href="https://github.com/RaulSantamaria1994/EasyOptics" target="_blank" rel="noopener">
+                <svg class="ic" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Ver código
+              </a>
+            </div>
+          </div>
+          <aside class="project-side">
+            <div>
+              <div class="side-label">Ficha</div>
+              <dl class="meta-list">
+                <div class="meta-row"><dt>Rol</dt><dd>Producto, experto de dominio y desarrollo</dd></div>
+                <div class="meta-row"><dt>Modelos</dt><dd>Locales (Ollama)</dd></div>
+                <div class="meta-row"><dt>Estado</dt><dd>Fases F0–F9 completadas</dd></div>
+                <div class="meta-row"><dt>Alcance</dt><dd>42 guías · dic 2026</dd></div>
+              </dl>
+            </div>
+            <div>
+              <div class="side-label">Arquitectura</div>
+              <figure class="arch" aria-label="Arquitectura de EasyOptics: la pregunta llega a una API FastAPI local, pasa por los guardrails, se recuperan fragmentos de 42 guías en PostgreSQL con pgvector, y un modelo local de Ollama genera la respuesta con citas verificadas; un conjunto de 126 preguntas doradas y un juez calibrado evalúan cada cambio en CI">
+                <div class="arch-node l-client"><span class="arch-layer">API local</span><strong>Pregunta del óptico · FastAPI</strong><small>aviso de finalidad · contenido generado por IA</small></div>
+                <div class="arch-link"><span>guardrails: datos personales · finalidad · inyección</span></div>
+                <div class="arch-row">
+                  <div class="arch-node l-api"><span class="arch-layer">Recuperación</span><strong>Top-5 fragmentos</strong><div class="arch-sub"><span>vectorial HNSW</span><span>léxica</span><span>RRF</span><span>reranker</span></div></div>
+                  <div class="arch-hlink" aria-hidden="true"></div>
+                  <div class="arch-node l-data"><span class="arch-layer">Datos</span><strong>PostgreSQL + pgvector</strong><small>42 guías por secciones</small></div>
+                </div>
+                <div class="arch-link"><span>contexto con página</span></div>
+                <div class="arch-row">
+                  <div class="arch-node l-api"><span class="arch-layer">Generación</span><strong>Respuesta con citas</strong><div class="arch-sub"><span>verificación de citas</span><span>abstención</span></div></div>
+                  <div class="arch-hlink" aria-hidden="true"></div>
+                  <div class="arch-node l-ext"><span class="arch-layer">Modelos</span><strong>Ollama</strong><small>qwen3:14b · bge-m3</small></div>
+                </div>
+                <div class="arch-link"><span>cada cambio, evaluado</span></div>
+                <div class="arch-node l-ext"><span class="arch-layer">Evaluación en CI</span><strong>126 preguntas doradas</strong><small>juez LLM calibrado · regresiones bloqueadas</small></div>
+                <div class="arch-legend"><span><i style="background:var(--terracotta)"></i>Cliente</span><span><i style="background:var(--ochre)"></i>Servidor</span><span><i style="background:var(--sage)"></i>Datos</span></div>
+              </figure>
+            </div>
+            <div>
+              <div class="side-label">Stack</div>
+              <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">SQLAlchemy · Alembic</span><span class="tag">Pydantic</span><span class="tag">Ollama</span><span class="tag">qwen3</span><span class="tag">bge-m3</span><span class="tag">pytest</span><span class="tag">mypy · Ruff</span><span class="tag">Docker Compose</span></div>
+            </div>
+          </aside>
+        </article>
+
         <!-- Archifact -->
         <article class="project card glass reveal">
           <div class="project-main">
@@ -969,16 +1049,53 @@
         <!-- Hoja de ruta -->
         <article class="roadmap card glass reveal" aria-labelledby="roadmapTitle">
           <div class="roadmap-head">
-            <span class="badge">En construcción</span>
-            <h3 id="roadmapTitle">Proyectos de IA del bootcamp</h3>
-            <p>Se publicarán en GitHub a medida que avance el bootcamp de AI Engineering, con su código, sus métricas de evaluación y una demo desplegada.</p>
+            <span class="badge">Siguientes pasos</span>
+            <h3 id="roadmapTitle">Lo próximo</h3>
+            <p>El asistente RAG con evaluación ya está hecho: es EasyOptics. Esto es lo siguiente, que publicaré en GitHub con su código y sus métricas.</p>
           </div>
           <ol class="roadmap-list">
-            <li><strong>Asistente RAG con evaluación</strong><span>Embeddings, base vectorial, búsqueda híbrida y reranking, con un conjunto de pruebas que mide la calidad de las respuestas.</span><em>Módulos 4 y 8</em></li>
-            <li><strong>Agente con herramientas</strong><span>LangGraph con memoria y tool calling, conectado a servicios externos mediante MCP.</span><em>Módulo 5</em></li>
-            <li><strong>Producto de IA end-to-end</strong><span>Proyecto final: backend FastAPI, evaluado, con guardrails y desplegado con Docker.</span><em>Módulo 9</em></li>
+            <li><strong>Router con tool calling en EasyOptics</strong><span>Catálogos de productos ópticos en SQL y un router que decide si consultar las guías o los catálogos, medido con la misma evaluación.</span><em>Fases F6 y F7</em></li>
+            <li><strong>Agente con herramientas</strong><span>LangGraph con memoria y tool calling, conectado a servicios externos mediante MCP.</span><em>Bootcamp · módulo 5</em></li>
+            <li><strong>Proyecto final del bootcamp</strong><span>Producto de IA end-to-end, evaluado, con guardrails y desplegado, defendido ante un panel técnico.</span><em>Bootcamp · módulo 9</em></li>
           </ol>
         </article>
+
+        <!-- Más proyectos y colaboraciones -->
+        <div class="more-head reveal">
+          <h3>Más proyectos y colaboraciones</h3>
+          <p>Proyectos más pequeños y trabajo en equipo durante el bootcamp.</p>
+        </div>
+        <div class="more-grid">
+          <article class="mini card glass lift reveal">
+            <div class="mini-top"><h4>job-helper</h4><span class="mini-kind">Proyecto propio</span></div>
+            <div class="mini-meta">Búsqueda de empleo con IA · personal y local</div>
+            <p>Cada día propone hasta cinco ofertas de LinkedIn que encajan con mi perfil, con una puntuación determinista en código, y adapta mi CV y mi carta a cada una con un LLM que solo reordena lo que ya está en el CV. Busca a ritmo humano y cumple el RGPD.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Mem0 · Qdrant</span><span class="tag">LLM</span><span class="tag">Playwright</span><span class="tag">Arquitectura hexagonal</span><span class="tag">137 tests</span></div>
+            <div class="mini-links"><a class="btn btn-small btn-dark" href="https://github.com/RaulSantamaria1994/job-helper" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Código</a></div>
+          </article>
+          <article class="mini card glass lift reveal">
+            <div class="mini-top"><h4>WH40K List Creator</h4><span class="mini-kind">Proyecto propio</span></div>
+            <div class="mini-meta">Agent Skill · Warhammer 40,000</div>
+            <p>Skill para Claude Code, Cursor, Gemini CLI y Codex que crea listas de ejército legales y optimizadas: descarga los datos de la comunidad (BSData), calcula el daño esperado de cada unidad y busca la mejor combinación con un optimizador.</p>
+            <div class="tags"><span class="tag">Agent Skills</span><span class="tag">Python</span><span class="tag">Optimización</span><span class="tag">34 tests</span></div>
+            <div class="mini-links"><a class="btn btn-small btn-dark" href="https://github.com/RaulSantamaria1994/WH40K-List-Creator" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Código</a></div>
+          </article>
+          <article class="mini card glass lift reveal">
+            <div class="mini-top"><h4>delivery-workflow</h4><span class="mini-kind">Colaboración</span></div>
+            <div class="mini-meta">Paquete de agentes de IA · equipo del bootcamp</div>
+            <p>Lleva una tarea de la idea a la pull request desde el chat del agente: issue, especificación, plan, implementación por rondas y revisión. Mis aportes: trazas con Langfuse (una por sesión) y la ejecución de las skills de git y forge desde el orquestador.</p>
+            <div class="tags"><span class="tag">Agentes de IA</span><span class="tag">Langfuse</span><span class="tag">APM</span><span class="tag">opencode · Claude Code</span></div>
+            <div class="mini-links"><a class="btn btn-small" href="https://github.com/venturars/delivery-workflow" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Repositorio</a></div>
+          </article>
+          <article class="mini card glass lift reveal">
+            <div class="mini-top"><h4>aTempo</h4><span class="mini-kind">Colaboración</span></div>
+            <div class="mini-meta">Registro de asistencia · equipo del bootcamp</div>
+            <p>App de escritorio para profesor y alumno. Mi aporte: un contrato inteligente en Solidity que registra la asistencia en blockchain, con su despliegue y la publicación de su ABI, y almacenes de datos de asistencia independientes.</p>
+            <div class="tags"><span class="tag">Solidity</span><span class="tag">Hardhat</span><span class="tag">Electron</span><span class="tag">Docker</span></div>
+            <div class="mini-links"><a class="btn btn-small" href="https://github.com/venturars/aTempo" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Repositorio</a></div>
+          </article>
+        </div>
+
       </div>
     </div>
   </section>
@@ -1045,19 +1162,19 @@
       <div class="sec-head reveal">
         <span class="pill-label glass"><svg class="ic" viewBox="0 0 24 24" style="color:var(--violet)"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>Stack</span>
         <h2 class="sec-title">Herramientas <span class="soft">de trabajo.</span></h2>
-        <p class="sec-sub">Rellenas, las que uso a diario. Con borde discontinuo, lo que estoy aprendiendo ahora en el bootcamp de AI Engineering.</p>
+        <p class="sec-sub">Rellenas, las que uso a diario en mis proyectos. Con borde discontinuo, lo que estoy aprendiendo ahora en el bootcamp de AI Engineering.</p>
       </div>
       <div class="skill-groups">
         <div class="skill-group wide card glass reveal">
-          <h3><i></i>IA generativa · en formación</h3>
-          <div class="tags"><span class="tag learning">APIs de LLMs (OpenAI, Anthropic, Google)</span><span class="tag learning">Prompt engineering</span><span class="tag learning">Structured outputs</span><span class="tag learning">RAG</span><span class="tag learning">Embeddings</span><span class="tag learning">Qdrant · ChromaDB · Pinecone</span><span class="tag learning">LangChain · LangGraph</span><span class="tag learning">Agentes y multi-agente</span><span class="tag learning">MCP</span><span class="tag learning">Evaluación (LangSmith, MLflow)</span><span class="tag learning">Guardrails</span><span class="tag learning">n8n</span></div>
+          <h3><i></i>IA generativa</h3>
+          <div class="tags"><span class="tag strong">RAG</span><span class="tag strong">pgvector</span><span class="tag strong">Embeddings (bge-m3)</span><span class="tag strong">Ollama</span><span class="tag strong">Evals de LLM</span><span class="tag strong">LLM-as-judge</span><span class="tag strong">Guardrails</span><span class="tag">Reranking · RRF</span><span class="tag">Mem0 · Qdrant</span><span class="tag">Langfuse</span><span class="tag learning">APIs de OpenAI · Anthropic · Google</span><span class="tag learning">Structured outputs</span><span class="tag learning">LangChain · LangGraph</span><span class="tag learning">Multi-agente</span><span class="tag learning">MCP</span><span class="tag learning">LangSmith · MLflow</span><span class="tag learning">n8n</span></div>
         </div>
         <div class="skill-group card glass lift reveal"><h3><i></i>Backend y APIs</h3><div class="tags"><span class="tag strong">Python</span><span class="tag strong">FastAPI</span><span class="tag strong">Pydantic</span><span class="tag strong">Fastify</span><span class="tag strong">zod</span><span class="tag strong">WebSockets</span><span class="tag">asyncio</span><span class="tag">REST</span><span class="tag">Better Auth · JWT</span><span class="tag">Node.js</span></div></div>
         <div class="skill-group card glass lift reveal"><h3><i></i>Datos</h3><div class="tags"><span class="tag strong">PostgreSQL</span><span class="tag strong">SQLAlchemy</span><span class="tag strong">Drizzle</span><span class="tag">SQL</span><span class="tag">Alembic</span><span class="tag">asyncpg</span><span class="tag">MongoDB</span></div></div>
         <div class="skill-group card glass lift reveal"><h3><i></i>Calidad y DevOps</h3><div class="tags"><span class="tag strong">pytest</span><span class="tag strong">Vitest</span><span class="tag strong">Git · GitHub</span><span class="tag strong">GitHub Actions</span><span class="tag">Docker</span><span class="tag">Railway</span><span class="tag">ESLint · Prettier</span></div></div>
         <div class="skill-group card glass lift reveal"><h3><i></i>Frontend y móvil</h3><div class="tags"><span class="tag strong">TypeScript</span><span class="tag strong">React Native</span><span class="tag strong">Expo</span><span class="tag">TanStack Query</span><span class="tag">Zustand</span><span class="tag">JavaScript</span><span class="tag">HTML · CSS</span></div></div>
         <div class="skill-group card glass lift reveal"><h3><i></i>Otros lenguajes</h3><div class="tags"><span class="tag">Java · Hibernate</span><span class="tag">Kotlin</span><span class="tag">C# · Unity</span><span class="tag">XML · XPath</span><span class="tag">Dynamics NAV</span></div></div>
-        <div class="skill-group card glass lift reveal"><h3><i></i>Desarrollo con IA</h3><div class="tags"><span class="tag strong">Claude Code</span><span class="tag strong">Spec-driven development</span><span class="tag strong">Agent Skills</span><span class="tag">AGENTS.md</span><span class="tag">Revisión de código generado</span></div></div>
+        <div class="skill-group card glass lift reveal"><h3><i></i>Desarrollo con IA</h3><div class="tags"><span class="tag strong">Claude Code</span><span class="tag strong">Spec-driven development</span><span class="tag strong">Agent Skills</span><span class="tag">opencode</span><span class="tag">AGENTS.md</span><span class="tag">Revisión de código generado</span></div></div>
       </div>
       <div class="legend reveal"><span><i class="strong"></i>Uso diario</span><span><i></i>Conocimiento práctico</span><span><i class="learning"></i>En formación (bootcamp Neoland)</span></div>
     </div>
@@ -1105,7 +1222,7 @@
       <div class="about">
         <div class="about-text card glass reveal">
           <p>Durante siete años trabajé en el <strong>sector sanitario</strong>, en óptica, optometría y audiología. Graduar una vista o detectar una pérdida auditiva exige método, calma y comprobar cada resultado antes de darlo por bueno.</p>
-          <p>En 2024 di el salto al <strong>desarrollo de software</strong>: un ciclo de DAM, prácticas en una empresa tecnológica y proyectos propios. He publicado <strong>Archifact</strong>, una Agent Skill evaluada que recomienda arquitectura de software, y <strong>Smartnomic</strong>, una app en producción construida con agentes de IA, con backend en Python y TypeScript, tiempo real, tests y CI. Desde octubre de 2026 me especializo en <strong>AI Engineering</strong> en Neoland: LLMs, RAG, agentes, evaluación y despliegue.</p>
+          <p>En 2024 di el salto al <strong>desarrollo de software</strong>: un ciclo de DAM, prácticas en una empresa tecnológica y proyectos propios. He construido <strong>EasyOptics</strong>, un RAG evaluado sobre guías clínicas de optometría que une mis dos mundos; he publicado <strong>Archifact</strong>, una Agent Skill evaluada que recomienda arquitectura de software, y <strong>Smartnomic</strong>, una app en producción construida con agentes de IA, con backend en Python y TypeScript, tiempo real, tests y CI. Desde octubre de 2026 me especializo en <strong>AI Engineering</strong> en Neoland: LLMs, RAG, agentes, evaluación y despliegue.</p>
           <p>Busco un equipo que construya productos con IA de verdad, donde pueda aportar una base sólida de backend, una obsesión sana por medir la calidad y, si es en salud, conocimiento real del sector.</p>
         </div>
         <div class="about-side card glass reveal">
@@ -1235,7 +1352,8 @@
     chip:'<svg class="ic" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 2v3M14 2v3M10 19v3M14 19v3M2 10h3M2 14h3M19 10h3M19 14h3"/></svg>',
     spark:'<svg class="ic" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg>',
     home:'<svg class="ic" viewBox="0 0 24 24"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1Z"/><path d="M9 21v-6h6v6"/></svg>',
-    layers:'<svg class="ic" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>'
+    layers:'<svg class="ic" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>',
+    eye:'<svg class="ic" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>'
   };
   // '*' = uso diario, '~' = en formación
   const tags = arr => '<div class="tags">' + arr.map(t => {
@@ -1257,8 +1375,9 @@
         '</div><div style="margin-top:12px">' + suggest([['proyectos','💼 Ver proyectos'],['porque','🔬 ¿Por qué IA?'],['contacto','✉️ Contactar']]) + '</div>'
     }),
     proyectos: () => ({
-      text: '<p>Estos son mis proyectos. El más reciente es <strong>Archifact</strong>, una Agent Skill publicada y evaluada. El más completo como producto en producción es <strong>Smartnomic</strong>. Todos se construyen con <strong>especificaciones, tests y CI</strong>.</p>',
+      text: '<p>Estos son mis proyectos. El más importante es <strong>EasyOptics</strong>, un RAG evaluado sobre guías clínicas de optometría. También he publicado <strong>Archifact</strong>, una Agent Skill, y tengo <strong>Smartnomic</strong> en producción. Todos se construyen con <strong>especificaciones, tests y CI</strong>.</p>',
       extra: '<div class="cards">' +
+        `<article class="cc glass"><div class="cc-icon" style="color:var(--blue)">${ic.eye}</div><h4>EasyOptics</h4><div class="meta">RAG · guías clínicas · modelos locales</div><p>Responde preguntas de ópticos sobre guías clínicas citando documento y página. 126 preguntas doradas, faithfulness 0,9957 y guardrails.</p><div class="row"><a class="btn btn-small btn-dark" href="${GITHUB}/EasyOptics" target="_blank" rel="noopener">${ic.code}Código</a><button class="btn btn-small" type="button" data-goto="#proyectos">Detalle${ic.arrow}</button></div></article>` +
         `<article class="cc glass"><div class="cc-icon" style="color:var(--violet)">${ic.layers}</div><h4>Archifact</h4><div class="meta">Agent Skill · v1.0.0 publicada</div><p>Recomienda una arquitectura por capa y la adapta al stack. 25 evals (93,5 % de acierto). Instalable en Cursor, Claude Code, Copilot y Gemini CLI.</p><div class="row"><a class="btn btn-small btn-dark" href="${GITHUB}/Archifact" target="_blank" rel="noopener">${ic.code}Código</a><a class="btn btn-small" href="${GITHUB}/Archifact/releases/tag/v1.0.0" target="_blank" rel="noopener">${ic.ext}Release</a></div></article>` +
         `<article class="cc glass"><div class="cc-icon" style="color:var(--teal)">${ic.home}</div><h4>Smartnomic</h4><div class="meta">TypeScript · Fastify · Expo · en producción</div><p>Finanzas del hogar para Android y web: tiempo real entre miembros, modo sin conexión y 79 ficheros de tests. Hecha con desarrollo dirigido por especificaciones y Claude Code.</p><div class="row"><a class="btn btn-small btn-dark" href="${GITHUB}/Smartnomic" target="_blank" rel="noopener">${ic.code}Código</a><a class="btn btn-small" href="https://smartnomicserver-production.up.railway.app/" target="_blank" rel="noopener">${ic.ext}App</a></div></article>` +
         `<article class="cc glass"><div class="cc-icon" style="color:var(--blue)">${ic.hex}</div><h4>RPG narrativo cooperativo</h4><div class="meta">FastAPI · WebSockets · React Native</div><p>Juego de rol multijugador en el móvil: salas en tiempo real, motor d20 propio, historias en JSON y más de 20 suites de tests.</p><div class="row"><a class="btn btn-small btn-dark" href="${GITHUB}/RPG" target="_blank" rel="noopener">${ic.code}Código</a><button class="btn btn-small" type="button" data-goto="#proyectos">Detalle${ic.arrow}</button></div></article>` +
@@ -1275,14 +1394,14 @@
         '</div>'
     }),
     stack: () => ({
-      text: '<p>Mi día a día es <strong>Python y FastAPI</strong>, <strong>TypeScript con Fastify y Expo</strong> en Smartnomic, y <strong>Agent Skills</strong> en Archifact, trabajando con agentes de IA. En el bootcamp estoy sumando toda la parte de <strong>IA generativa</strong>. Relleno = uso diario; discontinuo = en formación.</p>',
+      text: '<p>Mi día a día es <strong>Python y FastAPI</strong>, con <strong>RAG, pgvector, Ollama y evaluación de LLMs</strong> en EasyOptics, <strong>TypeScript con Fastify y Expo</strong> en Smartnomic y <strong>Agent Skills</strong> en Archifact, trabajando con agentes de IA. Relleno = uso diario; discontinuo = en formación.</p>',
       extra: '<div class="grid-cards">' +
         `<div class="gc glass"><h4>Backend y APIs</h4>${tags(['*Python','*FastAPI','*Pydantic','*Fastify','*zod','*WebSockets','asyncio','REST'])}</div>` +
         `<div class="gc glass"><h4>Datos</h4>${tags(['*PostgreSQL','*SQLAlchemy','*Drizzle','Alembic','MongoDB'])}</div>` +
         `<div class="gc glass"><h4>Calidad y DevOps</h4>${tags(['*pytest','*Vitest','*GitHub Actions','Docker','Railway'])}</div>` +
         `<div class="gc glass"><h4>Frontend y móvil</h4>${tags(['*TypeScript','*React Native','*Expo','TanStack Query'])}</div>` +
         `<div class="gc glass"><h4>Desarrollo con IA</h4>${tags(['*Claude Code','*Spec-driven development','*Agent Skills','AGENTS.md'])}</div>` +
-        `<div class="gc glass wide"><h4>IA generativa · en formación</h4>${tags(['~APIs de LLMs','~Prompt engineering','~Structured outputs','~RAG','~Embeddings','~Qdrant · ChromaDB','~LangChain · LangGraph','~Agentes','~MCP','~Evals · LangSmith','~Guardrails'])}</div>` +
+        `<div class="gc glass wide"><h4>IA generativa</h4>${tags(['*RAG','*pgvector','*Embeddings','*Ollama','*Evals de LLM','*LLM-as-judge','*Guardrails','Mem0 · Qdrant','Langfuse','~APIs comerciales de LLMs','~LangChain · LangGraph','~MCP'])}</div>` +
         '</div>'
     }),
     experiencia: () => ({
@@ -1349,7 +1468,7 @@
     ['contacto',       ['contact','email','correo','mail','telefono','llamar','linkedin','hablar','escribir','contratar','entrevista','hire']],
     ['porque',         ['por que ia','porque ia','por que la ia','cambio','salto','reconver','why ai','motiv']],
     ['archifact',      ['archifact','arquitect','agent skill','skill de agente']],
-    ['proyectos',      ['proyecto','project','smartnomic','finanz','gasto','rpg','juego','portfolio','iot','vaelsys','codigo','github','repo','demo','produccion']],
+    ['proyectos',      ['proyecto','project','easyoptics','optics','guia','clinic','job-helper','warhammer','wh40k','atempo','delivery','smartnomic','finanz','gasto','rpg','juego','portfolio','iot','vaelsys','codigo','github','repo','demo','produccion']],
     ['stack',          ['stack','tecnolog','skill','habilidad','python','fastapi','typescript','fastify','claude','agente','vibe','lenguaje','herramienta','sabes','langchain','langgraph','rag','llm','docker','sql','framework']],
     ['formacion',      ['formacion','estudi','bootcamp','neoland','curso','titulo','dam','grado','master','universidad','education','study']],
     ['experiencia',    ['experiencia','trabajo','trabaj','empresa','optic','optomet','carrera','trayectoria','experience','sanitario','salud']],
